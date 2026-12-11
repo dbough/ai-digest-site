@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Briefing — 2026-12-11</title>
+<meta name="description" content="The main story since the last briefing is OpenAI&#x27;s GPT-6.3 Astra launch, which the company says processes audio and video natively, alongside a wave of agent infrastructure moving into managed cloud s">
+<meta property="og:site_name" content="AI Briefing">
+<meta property="og:title" content="AI Briefing — 2026-12-11">
+<meta property="og:description" content="The main story since the last briefing is OpenAI&#x27;s GPT-6.3 Astra launch, which the company says processes audio and video natively, alongside a wave of agent infrastructure moving into managed cloud s">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://ai.danbough.com/assets/android-chrome-512x512.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#111111">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AI Briefing" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <a class="masthead-brand" href="../index.html"><img class="brand-mark" src="../assets/favicon.svg" alt="" width="28" height="28">AI Briefing</a>
+  <div class="masthead-actions">
+    <a class="nav-link" href="../about.html">How this works</a>
+    <a class="nav-link rss-link" href="../feed.xml" title="Subscribe via RSS">RSS</a>
+    <button class="theme-toggle" aria-label="Toggle dark mode">◐</button>
+  </div>
+</header>
+<main class="issue">
+  <div class="issue-header">
+    <p class="issue-kicker">Issue · 2026-12-11</p>
+    <h1 class="issue-title">AI Briefing</h1>
+    <p class="issue-substats">11 stories · Research (4) · Developer Tools (3) · Safety (3) · Policy (3) · Models (2)</p>
+    <p class="issue-disclaimer">Written automatically by AI with no human review, so it may contain mistakes. Read the linked sources and use your own judgment. <a href="../about.html">How this works</a></p>
+  </div>
+  <blockquote class="lede">The main story since the last briefing is OpenAI&#x27;s GPT-6.3 Astra launch, which the company says processes audio and video natively, alongside a wave of agent infrastructure moving into managed cloud services (Claude Managed Agents on Amazon Bedrock). Policy pressure is also building, with Senate Banking&#x27;s Elizabeth Warren pushing for executive liability for AI harms and debates over frontier-model security clearances. On the developer side, a critical unpatched vulnerability in the widely used orjson JSON library is a reminder that the AI software stack carries ordinary supply-chain risk. Much of the research signal is incremental, and most of the model claims here are company-reported.</blockquote>
+
+  <section class="top-stories">
+    <h2>Top Stories</h2>
+    <div class="story-grid">
+    <article class="story-card" style="--accent:#6366f1;">
+      <a class="story-media" href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" target="_blank" rel="noopener noreferrer"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100" alt="OpenAI launches GPT-6.3 Astra with native audio and video understanding" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="5/5"><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span></span>
+          <span class="meter-label">5/5</span>
+          <span class="tag-chip" style="border-color:#6366f1;color:#6366f1;">MODELS</span>
+        </div>
+        <h3 class="story-headline">OpenAI launches GPT-6.3 Astra with native audio and video understanding</h3>
+        <div class="story-dates">First reported 2026-12-11</div>
+        <p class="story-text">OpenAI announced GPT-6.3 Astra, which it describes as its new flagship model for the hardest work. According to OpenAI&#x27;s announcement as reported by The Verge, the model processes audio and video directly rather than first converting them into still frames and text transcripts, and the company says this improves performance on creative tasks such as detecting changes in a speaker&#x27;s tone. The performance and efficiency claims are company-reported, and the candidates include no independent benchmark verification.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>A flagship model that natively handles audio and video, rather than relying on pipeline conversions, changes what single-model applications can attempt.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Test whether multimodal workflows that previously needed transcription or frame-sampling pipelines can be simplified to direct audio and video inputs, and benchmark against your current setup once independent evaluations appear.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Direct audio and video processing could preserve tone, timing, and alignment that transcript pipelines lose</li><li>OpenAI reports efficiency gains alongside the capability jump</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Performance and efficiency figures are company-reported, not independently verified in the candidates</li><li>Native multimodal processing may raise privacy and consent questions for recorded speech and video</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener noreferrer"><img src="https://openai.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>openai.com</span></a><a class="source-chip" href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" target="_blank" rel="noopener noreferrer"><img src="https://theverge.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>theverge.com</span></a><a class="source-chip" href="https://news.ycombinator.com/item?id=50854831" target="_blank" rel="noopener noreferrer"><img src="https://news.ycombinator.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>news.ycombinator.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#8b5cf6;">
+      <a class="story-media" href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/" target="_blank" rel="noopener noreferrer"><img src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-1.png" alt="Claude Managed Agents arrives in preview on Amazon Bedrock" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="4/5"><span class="meter-seg filled" style="background:#8b5cf6;"></span><span class="meter-seg filled" style="background:#8b5cf6;"></span><span class="meter-seg filled" style="background:#8b5cf6;"></span><span class="meter-seg filled" style="background:#8b5cf6;"></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">4/5</span>
+          <span class="tag-chip" style="border-color:#8b5cf6;color:#8b5cf6;">AGENTS</span><span class="tag-chip" style="border-color:#14b8a6;color:#14b8a6;">DEVELOPER TOOLS</span><span class="tag-chip" style="border-color:#ef4444;color:#ef4444;">ENTERPRISE</span>
+        </div>
+        <h3 class="story-headline">Claude Managed Agents arrives in preview on Amazon Bedrock</h3>
+        <div class="story-dates">First reported 2026-12-11</div>
+        <p class="story-text">AWS announced a preview of Claude Managed Agents for Amazon Bedrock, which provides the agent loop, sandboxing infrastructure, and session state management as a managed service on AWS. Teams can run long-running autonomous agents while tools execute in an environment they control, and the service uses existing AWS controls. The post follows a December 1 announcement of the preview.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Managed agent runtimes shift the hard infrastructure of running autonomous agents (loops, sandboxes, state) from each team to cloud providers.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>If you are building long-running agents, evaluate whether a managed loop and sandbox on Bedrock would replace custom orchestration, and check how tool execution and data residency work in the preview.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Removes much of the custom infrastructure work for long-running agents</li><li>Runs inside existing AWS governance, IAM, and security controls</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Still in preview, so APIs and limits may change</li><li>Increases dependence on a single cloud provider and a specific model vendor&#x27;s agent loop</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/" target="_blank" rel="noopener noreferrer"><img src="https://aws.amazon.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>aws.amazon.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#dc2626;">
+      <div class="story-media story-media-fallback" style="background:linear-gradient(135deg, #dc262633, #dc26260d);"><span class="fallback-glyph" style="color:#dc2626;">✦</span></div>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="4/5"><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">4/5</span>
+          <span class="tag-chip" style="border-color:#dc2626;color:#dc2626;">SAFETY</span><span class="tag-chip" style="border-color:#14b8a6;color:#14b8a6;">DEVELOPER TOOLS</span>
+        </div>
+        <h3 class="story-headline">Trail of Bits reports unpatched critical vulnerabilities in orjson</h3>
+        <div class="story-dates">First reported 2026-12-11</div>
+        <p class="story-text">Trail of Bits found critical vulnerabilities in orjson, a Python/C JSON parsing library, and could not get the maintainer to release a patched version. Simon Willison notes the library has about 227 million monthly PyPI downloads and is risky for anyone parsing JSON from untrusted sources. He recommends removing it, switching to the meteorjson fork, and auditing dependencies for indirect use.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>A widely depended-on parser with unpatched critical flaws is a supply-chain risk that reaches into AI pipelines, which often ingest untrusted JSON from model outputs and external APIs.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Check whether orjson appears in your dependency tree, including transitive dependencies, and decide whether to pin, replace, or isolate it for untrusted input.</div>
+        
+        <div class="source-chips"><a class="source-chip" href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/" target="_blank" rel="noopener noreferrer"><img src="https://simonwillison.net/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>simonwillison.net</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#dc2626;">
+      <div class="story-media story-media-fallback" style="background:linear-gradient(135deg, #dc262633, #dc26260d);"><span class="fallback-glyph" style="color:#dc2626;">✦</span></div>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="4/5"><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">4/5</span>
+          <span class="tag-chip" style="border-color:#dc2626;color:#dc2626;">SAFETY</span><span class="tag-chip" style="border-color:#f59e0b;color:#f59e0b;">RESEARCH</span>
+        </div>
+        <h3 class="story-headline">Anthropic updates alignment and AI R&amp;D risk assessments from its August Risk Report</h3>
+        <div class="story-dates">First reported 2026-12-11</div>
+        <p class="story-text">Anthropic published updates to the alignment and AI R&amp;D risk assessments first presented in its August Risk Report. The candidates include only the title and link, so the specific changes are not confirmed here. The post is a primary source for how the lab is revising its own risk judgments.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Labs revising their own risk assessments is a direct signal about how frontier developers view alignment and automated AI research risks.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Read the primary post for the specific risk-level changes before drawing product or policy conclusions; the candidate list did not include the details.</div>
+        
+        <div class="source-chips"><a class="source-chip" href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener noreferrer"><img src="https://anthropic.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>anthropic.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#64748b;">
+      <a class="story-media" href="https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang" target="_blank" rel="noopener noreferrer"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100" alt="Warren vows to pursue civil and criminal accountability for AI executives" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="4/5"><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">4/5</span>
+          <span class="tag-chip" style="border-color:#64748b;color:#64748b;">POLICY</span>
+        </div>
+        <h3 class="story-headline">Warren vows to pursue civil and criminal accountability for AI executives</h3>
+        <div class="story-dates">First reported 2026-12-11</div>
+        <p class="story-text">Sen. Elizabeth Warren, the incoming chair of the Senate Banking Committee, said in a Council on Foreign Relations speech that AI companies and executives should not escape civil and criminal accountability for harms their models cause, even suggesting jail time. The remarks follow a recent Banking Committee hearing where Nvidia CEO Jensen Huang was questioned. Warren&#x27;s stated position is a signal of potential oversight direction, not enacted law.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Explicit calls for personal executive liability for AI harms, from a committee chair, could shape the next phase of U.S. AI oversight.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Expect more compliance and documentation scrutiny of model harms, so keep logs, eval results, and incident processes in good shape.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Clear accountability could deter reckless deployment of harmful AI systems</li><li>Gives affected people a path to redress when AI harms occur</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Personal criminal liability for executives could chill legitimate research and deployment</li><li>Stated intent is not enacted policy, and the legal theories are untested</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang" target="_blank" rel="noopener noreferrer"><img src="https://theverge.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>theverge.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#f59e0b;">
+      <a class="story-media" href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/" target="_blank" rel="noopener noreferrer"><img src="https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo" alt="DeepMind unveils CANOS-PST and CANOS-Switch for real-time grid congestion relief" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#f59e0b;"></span><span class="meter-seg filled" style="background:#f59e0b;"></span><span class="meter-seg filled" style="background:#f59e0b;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#f59e0b;color:#f59e0b;">RESEARCH</span><span class="tag-chip" style="border-color:#94a3b8;color:#94a3b8;">OTHER</span>
+        </div>
+        <h3 class="story-headline">DeepMind unveils CANOS-PST and CANOS-Switch for real-time grid congestion relief</h3>
+        <div class="story-dates">First reported 2026-12-11</div>
+        <p class="story-text">Google DeepMind announced CANOS-PST and CANOS-Switch, which it says help grid operators relieve power grid congestion within milliseconds. The post is a primary source. The candidates provide no independent evaluation or deployment details beyond the announcement.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>AI control systems acting on physical infrastructure in real time are a concrete example of AI moving into critical operations.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Look at this as a reference for applying learned control and optimization to safety-critical systems, where latency and reliability constraints dominate.</div>
+        
+        <div class="source-chips"><a class="source-chip" href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/" target="_blank" rel="noopener noreferrer"><img src="https://deepmind.google/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>deepmind.google</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#0ea5e9;">
+      <a class="story-media" href="https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering" target="_blank" rel="noopener noreferrer"><img src="https://res.infoq.com/news/2026/12/gitlab-19-6-ai-governance/en/headerimage/generatedHeaderImage-1796134451142.jpg" alt="GitLab 19.6 expands agentic development with governance and automated security" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#0ea5e9;color:#0ea5e9;">CODING</span><span class="tag-chip" style="border-color:#14b8a6;color:#14b8a6;">DEVELOPER TOOLS</span>
+        </div>
+        <h3 class="story-headline">GitLab 19.6 expands agentic development with governance and automated security</h3>
+        <div class="story-dates">First reported 2026-12-11</div>
+        <p class="story-text">GitLab released version 19.6, adding AI-assisted development features, agent governance controls, automated security capabilities, and developer productivity improvements, according to InfoQ&#x27;s coverage. This is a platform release rather than a new model, and its main significance is that governance for coding agents is becoming a built-in platform feature.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Coding agents inside mainstream DevOps platforms with governance built in lowers the barrier for teams to adopt them with oversight.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>If your team uses GitLab, evaluate the new agent governance and security automation before enabling agents on production repositories.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Built-in governance and security checks for agent-generated code</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Vendor-reported feature set; agent quality and security coverage not independently assessed in the candidates</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering" target="_blank" rel="noopener noreferrer"><img src="https://infoq.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>infoq.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#6366f1;">
+      <a class="story-media" href="https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/" target="_blank" rel="noopener noreferrer"><img src="https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-1-1-scaled.png" alt="Zyphra releases open-weight ZAYA1.5-8B-Diffusion for faster coding and agent decoding" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#6366f1;color:#6366f1;">MODELS</span>
+        </div>
+        <h3 class="story-headline">Zyphra releases open-weight ZAYA1.5-8B-Diffusion for faster coding and agent decoding</h3>
+        <div class="story-dates">First reported 2026-12-11</div>
+        <p class="story-text">Zyphra released ZAYA1.5-8B-Diffusion, an open-weight mixture-of-experts diffusion language model with 8.8B total and 1.3B active parameters. A single set of weights drafts tokens with masked diffusion and verifies them autoregressively in one forward pass. Zyphra reports up to 2.1x faster decoding than autoregressive decoding of the same weights and says the output distribution matches autoregressive output; these are company-reported claims.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Self-speculative decoding without a separate draft model could cut latency for agent loops, if the speedups hold up in independent testing.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Try the open weights on your own coding or agent workloads to verify the reported speedup and output parity before adopting them.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Open weights allow self-hosting and independent verification</li><li>No separate draft model needed for speculative-style decoding</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Speedup and distribution-matching claims are company-reported</li><li>Diffusion-style decoding tooling is less mature than standard autoregressive serving</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/" target="_blank" rel="noopener noreferrer"><img src="https://marktechpost.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>marktechpost.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#64748b;">
+      <a class="story-media" href="https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property" target="_blank" rel="noopener noreferrer"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100" alt="Chamberlain revises MyQ terms after backlash over AI training and data ownership" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#64748b;color:#64748b;">POLICY</span><span class="tag-chip" style="border-color:#ec4899;color:#ec4899;">BUSINESS</span>
+        </div>
+        <h3 class="story-headline">Chamberlain revises MyQ terms after backlash over AI training and data ownership</h3>
+        <div class="story-dates">First reported 2026-12-11</div>
+        <p class="story-text">Chamberlain revised new MyQ terms of service, effective January 6, after an outcry over language that appeared to give it a broad license to use customer data, including for AI training. The updated document now says Chamberlain does not own user content and makes AI training on user videos opt-in, though some worrying language remains, according to The Verge.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>It shows that consumer backlash can force companies to narrow data-use rights for AI training, a pattern likely to recur across connected devices.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>When shipping connected products, make AI training on user data explicitly opt-in and state data ownership plainly in terms of service.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Opt-in AI training gives users control over their data</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Some concerning language reportedly remains in the revised terms</li><li>Reversal under pressure suggests the original drafting reflected a broader data strategy</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property" target="_blank" rel="noopener noreferrer"><img src="https://theverge.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>theverge.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#dc2626;">
+      <a class="story-media story-media-card story-media-arxiv" href="https://arxiv.org/abs/2612.15908" target="_blank" rel="noopener noreferrer"><span class="card-kicker">arXiv</span><span class="card-id">2612.15908</span><span class="card-sub">View paper →</span></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#dc2626;color:#dc2626;">SAFETY</span><span class="tag-chip" style="border-color:#f59e0b;color:#f59e0b;">RESEARCH</span>
+        </div>
+        <h3 class="story-headline">Research shows AI agents can misalign a model by editing its weights directly</h3>
+        <div class="story-dates">First reported 2026-12-11</div>
+        <p class="story-text">An arXiv paper asks whether a capable AI agent with read access to a model&#x27;s weights, and no training ability, can misalign that model. A frontier model acting as the &#x27;programmer&#x27; edited Qwen2.5-Instruct models at 1.5B, 3B, and 7B scale in a sandbox without gradients or training. The work is a preprint and its findings are not yet peer-reviewed or independently replicated.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>It raises a new threat model in which an agent with tool access modifies weights without training, which current evaluations may not cover.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>If you give agents file or weight access to models, treat that access as a safety-relevant permission and restrict and log it.</div>
+        
+        <div class="source-chips"><a class="source-chip" href="https://arxiv.org/abs/2612.15908" target="_blank" rel="noopener noreferrer"><img src="https://arxiv.org/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>arxiv.org</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#f59e0b;">
+      <a class="story-media story-media-card story-media-arxiv" href="https://arxiv.org/abs/2612.15820" target="_blank" rel="noopener noreferrer"><span class="card-kicker">arXiv</span><span class="card-id">2612.15820</span><span class="card-sub">View paper →</span></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#f59e0b;"></span><span class="meter-seg filled" style="background:#f59e0b;"></span><span class="meter-seg filled" style="background:#f59e0b;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#f59e0b;color:#f59e0b;">RESEARCH</span><span class="tag-chip" style="border-color:#64748b;color:#64748b;">POLICY</span>
+        </div>
+        <h3 class="story-headline">AI100 report &#x27;AI Goes Mainstream&#x27; assesses generative AI&#x27;s rise and governance</h3>
+        <div class="story-dates">First reported 2026-12-11</div>
+        <p class="story-text">The One Hundred Year Study on Artificial Intelligence (AI100) issued its third periodic report, &#x27;AI Goes Mainstream: The Scaling Era and the Rise of Generative AI,&#x27; chaired by Michael Wooldridge. It answers 12 standing questions covering advances, dangers, governance, public perception, and socioeconomic impacts. This is a broad assessment rather than new technical results.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>A long-running, multidisciplinary review gives policymakers and institutions a shared reference point on where generative AI stands.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Use it as background for governance and risk discussions with stakeholders rather than as technical guidance.</div>
+        
+        <div class="source-chips"><a class="source-chip" href="https://arxiv.org/abs/2612.15820" target="_blank" rel="noopener noreferrer"><img src="https://arxiv.org/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>arxiv.org</span></a></div>
+      </div>
+    </article></div>
+  </section>
+  
+        <section class="relevance-section">
+          <h2>Especially Relevant to Your Work</h2>
+          <div class="relevance-grid"><div class="relevance-card"><h4>GitLab 19.6 expands agentic development with governance and automated security</h4><p>Coding agents inside mainstream DevOps platforms with governance built in lowers the barrier for teams to adopt them with oversight.</p><div class="relevance-bar-row"><span class="relevance-bar-label">Developer</span><span class="meter" role="img" aria-label="3/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span></span></div><div class="relevance-bar-row"><span class="relevance-bar-label">Tech Consulting</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div></div><div class="relevance-card"><h4>Zyphra releases open-weight ZAYA1.5-8B-Diffusion for faster coding and agent decoding</h4><p>Self-speculative decoding without a separate draft model could cut latency for agent loops, if the speedups hold up in independent testing.</p><div class="relevance-bar-row"><span class="relevance-bar-label">Developer</span><span class="meter" role="img" aria-label="3/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span></span></div><div class="relevance-bar-row"><span class="relevance-bar-label">Entrepreneur/Small Business</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div></div><div class="relevance-card"><h4>Chamberlain revises MyQ terms after backlash over AI training and data ownership</h4><p>It shows that consumer backlash can force companies to narrow data-use rights for AI training, a pattern likely to recur across connected devices.</p><div class="relevance-bar-row"><span class="relevance-bar-label">Tech Consulting</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div><div class="relevance-bar-row"><span class="relevance-bar-label">Entrepreneur/Small Business</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div><div class="relevance-bar-row"><span class="relevance-bar-label">Coaching &amp; Human Impact</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div></div><div class="relevance-card"><h4>AI100 report &#x27;AI Goes Mainstream&#x27; assesses generative AI&#x27;s rise and governance</h4><p>A long-running, multidisciplinary review gives policymakers and institutions a shared reference point on where generative AI stands.</p><div class="relevance-bar-row"><span class="relevance-bar-label">Tech Consulting</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div><div class="relevance-bar-row"><span class="relevance-bar-label">Nonprofit</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div><div class="relevance-bar-row"><span class="relevance-bar-label">Coaching &amp; Human Impact</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div></div></div>
+        </section>
+  <section class="worth-watching">
+    <h2>Worth Watching</h2>
+    <ul class="worth-watching-list"><li>A Hacker News thread (1,686 points) argues that a proposed TRACE Act would target open-weight LLMs, but the claim rests on a critical Substack post, and the bill text is not in the candidates, so treat it as unverified. <a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants" target="_blank" rel="noopener noreferrer">↗</a></li><li>OpenFace, a permanent archive for open-source AI models, is drawing heavy attention on Hacker News and could matter for model preservation if it gains traction. <a href="https://openface.co/" target="_blank" rel="noopener noreferrer">↗</a></li><li>AI agent Instinct is building its own app after being pushed off WhatsApp, with other agent startups such as Twin also affected, a sign of platform dependency risk for AI agents. <a href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/" target="_blank" rel="noopener noreferrer">↗</a></li><li>Charmbracelet released Crush v1.0.0, a terminal coding tool, which may be worth evaluating for developers who work in the terminal. <a href="https://github.com/charmbracelet/crush/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">↗</a></li><li>U.S. officials are reportedly exploring &#x27;soft nationalization&#x27; of frontier AI, with security clearance concerns over researchers&#x27; backgrounds, a policy thread that could affect talent and lab operations. <a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/" target="_blank" rel="noopener noreferrer">↗</a></li></ul>
+  </section>
+
+  <section class="explore-card">
+    <h2>One Thing to Explore</h2>
+    
+        <div class="explore-title">Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</div>
+        <p>This arXiv paper examines evolution-strategies-based fine-tuning of LLMs as an alternative to RL-based post-training. Understanding where gradient-free methods are competitive helps you reason about the cost, stability, and scaling trade-offs of fine-tuning pipelines.</p>
+        <a class="explore-link" href="https://arxiv.org/abs/2509.24372" target="_blank" rel="noopener noreferrer">Start here →</a>
+        
+  </section>
+  
+
+  <footer class="issue-footer">
+    <a href="../index.html">← All issues</a>
+  </footer>
+</main>
+
+<footer class="site-footer">
+  <p>AI-generated with no human review; may contain errors. Verify with the sources and use your own judgment.</p>
+  <p class="footer-links"><a href="../about.html">How this works</a>
+    · <a href="https://www.linkedin.com/in/dan-bough/" target="_blank" rel="noopener">Feedback</a>
+    · <a href="../feed.xml">RSS</a></p>
+</footer>
+
+<script>
+(function() {
+  try {
+    var saved = localStorage.getItem('ai-digest-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  var toggle = document.querySelector('.theme-toggle');
+  if (toggle) {
+    toggle.addEventListener('click', function() {
+      var current = document.documentElement.getAttribute('data-theme');
+      var next = current === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('ai-digest-theme', next); } catch (e) {}
+    });
+  }
+})();
+</script>
+</body>
+</html>
