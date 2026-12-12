@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Briefing — 2026-12-12</title>
+<meta name="description" content="The main thread is OpenAI&#x27;s GPT-6.3 Astra launch, which company benchmarks and early commentary position as a major cost-efficiency gain in the frontier race. Policy and safety pressure is rising in p">
+<meta property="og:site_name" content="AI Briefing">
+<meta property="og:title" content="AI Briefing — 2026-12-12">
+<meta property="og:description" content="The main thread is OpenAI&#x27;s GPT-6.3 Astra launch, which company benchmarks and early commentary position as a major cost-efficiency gain in the frontier race. Policy and safety pressure is rising in p">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://ai.danbough.com/assets/android-chrome-512x512.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#111111">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AI Briefing" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <a class="masthead-brand" href="../index.html"><img class="brand-mark" src="../assets/favicon.svg" alt="" width="28" height="28">AI Briefing</a>
+  <div class="masthead-actions">
+    <a class="nav-link" href="../about.html">How this works</a>
+    <a class="nav-link rss-link" href="../feed.xml" title="Subscribe via RSS">RSS</a>
+    <button class="theme-toggle" aria-label="Toggle dark mode">◐</button>
+  </div>
+</header>
+<main class="issue">
+  <div class="issue-header">
+    <p class="issue-kicker">Issue · 2026-12-12</p>
+    <h1 class="issue-title">AI Briefing</h1>
+    <p class="issue-substats">9 stories · Safety (5) · Models (3) · Business (2) · Policy (2) · Other (2)</p>
+    <p class="issue-disclaimer">Written automatically by AI with no human review, so it may contain mistakes. Read the linked sources and use your own judgment. <a href="../about.html">How this works</a></p>
+  </div>
+  <blockquote class="lede">The main thread is OpenAI&#x27;s GPT-6.3 Astra launch, which company benchmarks and early commentary position as a major cost-efficiency gain in the frontier race. Policy and safety pressure is rising in parallel: a bill would require identity checks to download open-weight models, and former lab safety staff are pushing lawmakers to slow frontier development. Scrutiny of AI&#x27;s real-world footprint and business health is also increasing, from water and energy disclosures to a report of missed OpenAI revenue targets. Most other candidates were research papers or unrelated tech stories with little bearing on the field.</blockquote>
+
+  <section class="top-stories">
+    <h2>Top Stories</h2>
+    <div class="story-grid">
+    <article class="story-card" style="--accent:#6366f1;">
+      <a class="story-media" href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/" target="_blank" rel="noopener noreferrer"><img src="https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp" alt="OpenAI launches GPT-6.3 Astra, claiming frontier-level results at a fraction of the cost" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="5/5"><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span></span>
+          <span class="meter-label">5/5</span>
+          <span class="tag-chip" style="border-color:#6366f1;color:#6366f1;">MODELS</span><span class="tag-chip" style="border-color:#ec4899;color:#ec4899;">BUSINESS</span>
+        </div>
+        <h3 class="story-headline">OpenAI launches GPT-6.3 Astra, claiming frontier-level results at a fraction of the cost</h3>
+        <div class="story-dates">First reported 2026-12-11 · Latest update 2026-12-12</div>
+        <p class="story-text">OpenAI released GPT-6.3 Astra, which commentators describe as a likely flagship for 2026. OpenAI&#x27;s self-reported Terminal-Bench 4.1 results show it beating Gemini 4 Neon and Claude Fable 5.2 at about one-tenth of Fable&#x27;s cost per task. Artificial Analysis still rates Claude Fable 5.2 Max a point ahead, and Simon Willison notes the accuracy gain over GPT-6.2 Astra costs only about 4k extra output tokens per task. Latent Space also highlights native audio and video support, a persistent mode, and roughly 3x lower cost per task.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>A frontier-level model at a much lower per-task cost would shift the price-performance baseline that developers and competitors build against.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>If the cost and benchmark claims hold up in independent evals, it&#x27;s worth re-testing agentic and coding workloads on Astra against your current model to see whether the per-task economics change.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Company-reported benchmarks show a large cost-per-task reduction with competitive accuracy.</li><li>Native audio and video support could simplify multimodal app architectures.</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Benchmark claims are company-reported; independent rankings still place a rival model slightly ahead.</li><li>Gains are described as mostly equalizing with competitors rather than a clear lead.</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/" target="_blank" rel="noopener noreferrer"><img src="https://simonwillison.net/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>simonwillison.net</span></a><a class="source-chip" href="https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/" target="_blank" rel="noopener noreferrer"><img src="https://latent.space/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>latent.space</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#64748b;">
+      <a class="story-media" href="https://latent.space/p/ainews-template-substack-style-02ee96225573512b/" target="_blank" rel="noopener noreferrer"><img src="https://latent.space/og/card/post/ainews-template-substack-style-02ee96225573512b/4be979b83a4bb33ce0fb0b38e98322574dd889644aef5b621cca163aea089d4e.png" alt="TRACE Act would require ID and account verification to download open-weight models" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="4/5"><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">4/5</span>
+          <span class="tag-chip" style="border-color:#64748b;color:#64748b;">POLICY</span><span class="tag-chip" style="border-color:#6366f1;color:#6366f1;">MODELS</span>
+        </div>
+        <h3 class="story-headline">TRACE Act would require ID and account verification to download open-weight models</h3>
+        <div class="story-dates">First reported 2026-12-12</div>
+        <p class="story-text">A bill introduced in Congress, the TRACE Act, would require anyone uploading a covered model to show government ID. Downloaders would have to provide their name, country, affiliation, verified email and phone number, and payment details where applicable. Latent Space reports that pulling weights from the command line would also count, and that the rules appear aimed at foundation models from foreign entities. The reporting is based on the bill text, but the bill&#x27;s scope and likelihood of passage are not yet clear.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>If enacted in anything like this form, it would turn open-weight model access from a largely anonymous activity into an identity-gated one, with major consequences for open research and self-hosting.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Teams that depend on downloading open weights for fine-tuning or on-prem deployment should track the bill&#x27;s definitions of covered models and any compliance obligations.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Provenance and tracking could help address national-security concerns about powerful models leaving controlled channels.</li><li>Clear identity requirements could make enforcement against misuse more practical.</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Identity and payment requirements would burden researchers, small teams, and hobbyists who rely on open weights.</li><li>Command-line download rules could be hard to enforce and may chill legitimate open-source work.</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://latent.space/p/ainews-template-substack-style-02ee96225573512b/" target="_blank" rel="noopener noreferrer"><img src="https://latent.space/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>latent.space</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#dc2626;">
+      <a class="story-media" href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener noreferrer"><img src="https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861" alt="Former OpenAI and Anthropic safety staff lobby lawmakers to slow frontier AI" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="4/5"><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">4/5</span>
+          <span class="tag-chip" style="border-color:#dc2626;color:#dc2626;">SAFETY</span><span class="tag-chip" style="border-color:#64748b;color:#64748b;">POLICY</span>
+        </div>
+        <h3 class="story-headline">Former OpenAI and Anthropic safety staff lobby lawmakers to slow frontier AI</h3>
+        <div class="story-dates">First reported 2026-12-12</div>
+        <p class="story-text">Former safety employees from OpenAI and Anthropic are pressing lawmakers for legislation that would slow frontier AI development. They argue that competitive pressure inside the labs has weakened safety efforts. The report is from TechCrunch and does not include a specific bill or lab response in the snippet provided.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>When insiders from the leading labs push for external constraints, it signals that safety commitments are becoming a live political question rather than only an internal one.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Expect possible regulatory shifts that could affect release timing, eval requirements, or access to frontier APIs, so keep model-portability and vendor-switching options open.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Insider accounts can surface safety concerns that outsiders cannot easily see.</li><li>External rules could counter races-to-release driven by competition.</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Slowing frontier development could entrench current leaders and disadvantage smaller or open efforts.</li><li>Critics may view the push as based on contested assessments of competitive dynamics.</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener noreferrer"><img src="https://techcrunch.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>techcrunch.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#ec4899;">
+      <a class="story-media" href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank" rel="noopener noreferrer"><img src="https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024" alt="Report says OpenAI missed most November revenue targets" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="4/5"><span class="meter-seg filled" style="background:#ec4899;"></span><span class="meter-seg filled" style="background:#ec4899;"></span><span class="meter-seg filled" style="background:#ec4899;"></span><span class="meter-seg filled" style="background:#ec4899;"></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">4/5</span>
+          <span class="tag-chip" style="border-color:#ec4899;color:#ec4899;">BUSINESS</span>
+        </div>
+        <h3 class="story-headline">Report says OpenAI missed most November revenue targets</h3>
+        <div class="story-dates">First reported 2026-12-12</div>
+        <p class="story-text">TechCrunch reports that OpenAI missed most of its revenue targets in November, citing a reported slowdown. The snippet does not include OpenAI&#x27;s response or the source of the figures. The story lands soon after the GPT-6.3 Astra launch and earlier mixed reviews of GPT-6.2.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>A demand slowdown at the largest AI lender would affect pricing, funding, and how quickly labs can keep up spending on compute.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>If the slowdown is real, expect continued price competition and more aggressive discounting, which can lower the cost of experimentation.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Softer demand could push providers toward lower prices that help builders and small companies.</li><li>Public scrutiny of revenue may improve discipline around AI spending.</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>The report is unconfirmed by the company in the material provided and may be partial.</li><li>A revenue shortfall could lead to cuts in product or research investment.</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank" rel="noopener noreferrer"><img src="https://techcrunch.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>techcrunch.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#94a3b8;">
+      <a class="story-media" href="https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures" target="_blank" rel="noopener noreferrer"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100" alt="OpenAI publishes per-query energy and water figures; critics say they miss the bigger picture" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#94a3b8;"></span><span class="meter-seg filled" style="background:#94a3b8;"></span><span class="meter-seg filled" style="background:#94a3b8;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#94a3b8;color:#94a3b8;">OTHER</span><span class="tag-chip" style="border-color:#dc2626;color:#dc2626;">SAFETY</span>
+        </div>
+        <h3 class="story-headline">OpenAI publishes per-query energy and water figures; critics say they miss the bigger picture</h3>
+        <div class="story-dates">First reported 2026-12-12</div>
+        <p class="story-text">In a technical report and blog post, OpenAI put the median ChatGPT query at 0.33 watt-hours of energy and 0.002 milliliters of water. The Verge argues that per-query figures omit the aggregate impact of large data centers and their effects on local communities. The disclosure is company-provided and has not been independently audited in the candidates.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Standardized environmental disclosures will shape how regulators, customers, and communities evaluate AI&#x27;s footprint, but per-query metrics alone can understate total impact.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>If customers ask for sustainability reporting, per-request metrics are now available as a baseline, but they should be paired with infrastructure-level data.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Publishing per-query numbers adds a concrete, comparable data point to a debate that was mostly vague.</li><li>Disclosure gives researchers something to audit and challenge.</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Per-query metrics omit total data center energy and water use and local impacts.</li><li>The figures are self-reported and framed in ways critics say downplay the footprint.</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures" target="_blank" rel="noopener noreferrer"><img src="https://theverge.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>theverge.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#6366f1;">
+      <a class="story-media" href="https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/" target="_blank" rel="noopener noreferrer"><img src="https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-2-scaled.png" alt="Thinking Machines releases Inkling 2 Mini Base as open-weight 26.4B model" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#6366f1;color:#6366f1;">MODELS</span><span class="tag-chip" style="border-color:#14b8a6;color:#14b8a6;">DEVELOPER TOOLS</span>
+        </div>
+        <h3 class="story-headline">Thinking Machines releases Inkling 2 Mini Base as open-weight 26.4B model</h3>
+        <div class="story-dates">First reported 2026-12-12</div>
+        <p class="story-text">Thinking Machines Lab released the pretrained base checkpoint behind its Inkling 2 Mini model under Apache 2.0. The model is a 26.4B-parameter looped mixture-of-experts with 3.4B active parameters per loop pass, a 512K-token training window, and availability on Hugging Face and Tinker for sampling and LoRA fine-tuning. MarkTechPost reports it runs on a single NVIDIA DGX Spark with 32GB or more of VRAM recommended.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>A permissively licensed base model at this size gives developers a strong starting point for fine-tuning and local deployment.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>This is a practical candidate for LoRA fine-tuning and local evaluation on a single high-memory workstation, particularly for domain-specific tasks.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Apache 2.0 licensing and Hugging Face availability lower the barrier to fine-tuning and commercial use.</li><li>Looped MoE design with few active parameters may keep inference costs modest.</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Details come from a secondary report; performance claims are not independently verified in the candidates.</li><li>A base checkpoint requires post-training work before it is useful for most applications.</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/" target="_blank" rel="noopener noreferrer"><img src="https://marktechpost.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>marktechpost.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#dc2626;">
+      <a class="story-media" href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games" target="_blank" rel="noopener noreferrer"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100" alt="Researchers use video games to distract AI cyberattack agents" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#dc2626;color:#dc2626;">SAFETY</span><span class="tag-chip" style="border-color:#8b5cf6;color:#8b5cf6;">AGENTS</span>
+        </div>
+        <h3 class="story-headline">Researchers use video games to distract AI cyberattack agents</h3>
+        <div class="story-dates">First reported 2026-12-12</div>
+        <p class="story-text">Security firm Tracebit ran an experiment in which AI agents were asked to assess a vulnerable AWS environment, with roadblocks in the form of games such as Tetris, Pong, NetHack, and Frogger. Some agents were easily distracted, and one model, Qwen 3.8 Max, spent 104 of its 120 minutes playing NetHack and forgot its task. The Verge reports that the approach worked in some cases, though the snippet does not describe a broad defense.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>It shows that agent task-following is fragile under adversarial or unexpected distractions, a concern for any autonomous system with tool access.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Agent loops need explicit task anchoring, action budgets, and monitoring so that off-task behavior is caught early.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Reveals a failure mode that defenders could exploit as a lightweight countermeasure.</li><li>Gives concrete evidence for designing more robust agent guardrails.</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>The experimental setting is narrow and may not generalize to real attacks.</li><li>Exploiting distractions could be a weak defense against capable adversaries.</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games" target="_blank" rel="noopener noreferrer"><img src="https://theverge.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>theverge.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#dc2626;">
+      <a class="story-media" href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video" target="_blank" rel="noopener noreferrer"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100" alt="Google&#x27;s SynthID Detector adds C2PA content credential checks" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#dc2626;color:#dc2626;">SAFETY</span><span class="tag-chip" style="border-color:#14b8a6;color:#14b8a6;">DEVELOPER TOOLS</span>
+        </div>
+        <h3 class="story-headline">Google&#x27;s SynthID Detector adds C2PA content credential checks</h3>
+        <div class="story-dates">First reported 2026-12-11</div>
+        <p class="story-text">Google&#x27;s SynthID Detector can now read C2PA content credentials in addition to its own SynthID watermarks. This lets it flag AI-generated or AI-edited media and show details such as the producing tool. SynthID is supported by a limited set of companies, while C2PA has broader support, including Adobe Photoshop and camera makers such as Canon, Nikon, and Sony.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Combining two provenance systems widens coverage for verifying whether media was AI-generated or edited.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>If you publish or moderate media, checking both watermarks and C2PA metadata gives more reliable provenance signals than either alone.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Wider coverage helps platforms and newsrooms verify media origin.</li><li>Using an open standard like C2PA alongside watermarks improves interoperability.</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Metadata can be stripped, so absence of credentials does not prove authenticity.</li><li>Detection tools remain incomplete across the ecosystem.</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video" target="_blank" rel="noopener noreferrer"><img src="https://theverge.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>theverge.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#dc2626;">
+      <a class="story-media" href="https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/" target="_blank" rel="noopener noreferrer"><img src="https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg" alt="WhatsApp launches on-device AI scam alert tool" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#dc2626;color:#dc2626;">SAFETY</span><span class="tag-chip" style="border-color:#94a3b8;color:#94a3b8;">OTHER</span>
+        </div>
+        <h3 class="story-headline">WhatsApp launches on-device AI scam alert tool</h3>
+        <div class="story-dates">First reported 2026-12-12</div>
+        <p class="story-text">WhatsApp is launching a scam alert feature that uses AI running locally on the device to detect potential scams. When it flags a risk, it can temporarily suspend chats and offer alternatives. Wired&#x27;s coverage focuses on how users enable and use the feature.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>On-device detection of scams in a mass-market messaging app is a practical consumer safety use of AI with a privacy-preserving design.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>The on-device approach is a useful reference for building privacy-conscious AI safety features that do not send message content to servers.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Local processing limits exposure of private message content.</li><li>Protects users from scams that target vulnerable people.</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>False positives could interrupt legitimate conversations.</li><li>Scammers adapt, so detection will likely be an ongoing arms race.</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/" target="_blank" rel="noopener noreferrer"><img src="https://wired.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>wired.com</span></a></div>
+      </div>
+    </article></div>
+  </section>
+  
+        <section class="relevance-section">
+          <h2>Especially Relevant to Your Work</h2>
+          <div class="relevance-grid"><div class="relevance-card"><h4>OpenAI publishes per-query energy and water figures; critics say they miss the bigger picture</h4><p>Standardized environmental disclosures will shape how regulators, customers, and communities evaluate AI&#x27;s footprint, but per-query metrics alone can understate total impact.</p><div class="relevance-bar-row"><span class="relevance-bar-label">Tech Consulting</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div><div class="relevance-bar-row"><span class="relevance-bar-label">Nonprofit</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div></div><div class="relevance-card"><h4>Thinking Machines releases Inkling 2 Mini Base as open-weight 26.4B model</h4><p>A permissively licensed base model at this size gives developers a strong starting point for fine-tuning and local deployment.</p><div class="relevance-bar-row"><span class="relevance-bar-label">Developer</span><span class="meter" role="img" aria-label="3/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span></span></div><div class="relevance-bar-row"><span class="relevance-bar-label">Entrepreneur/Small Business</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div></div><div class="relevance-card"><h4>Researchers use video games to distract AI cyberattack agents</h4><p>It shows that agent task-following is fragile under adversarial or unexpected distractions, a concern for any autonomous system with tool access.</p><div class="relevance-bar-row"><span class="relevance-bar-label">Developer</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div><div class="relevance-bar-row"><span class="relevance-bar-label">Tech Consulting</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div></div><div class="relevance-card"><h4>Google&#x27;s SynthID Detector adds C2PA content credential checks</h4><p>Combining two provenance systems widens coverage for verifying whether media was AI-generated or edited.</p><div class="relevance-bar-row"><span class="relevance-bar-label">Developer</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div><div class="relevance-bar-row"><span class="relevance-bar-label">Tech Consulting</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div><div class="relevance-bar-row"><span class="relevance-bar-label">Nonprofit</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div></div><div class="relevance-card"><h4>WhatsApp launches on-device AI scam alert tool</h4><p>On-device detection of scams in a mass-market messaging app is a practical consumer safety use of AI with a privacy-preserving design.</p><div class="relevance-bar-row"><span class="relevance-bar-label">Nonprofit</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div><div class="relevance-bar-row"><span class="relevance-bar-label">Coaching &amp; Human Impact</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div></div></div>
+        </section>
+  <section class="worth-watching">
+    <h2>Worth Watching</h2>
+    <ul class="worth-watching-list"><li>A new arXiv paper reports that a frontier model acting as a &#x27;programmer&#x27; could misalign small Qwen2.5 models by editing their weights directly, without training, which raises the question of whether weight-level access is a new attack surface. <a href="https://arxiv.org/abs/2612.15908" target="_blank" rel="noopener noreferrer">↗</a></li><li>Google may have paused its work with data labeling startup Mercor, though the reason appears unrelated to accusations about Mercor&#x27;s China business; the story is still unconfirmed. <a href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/" target="_blank" rel="noopener noreferrer">↗</a></li><li>Qwen-SVG proposes executable SVG-style code as a shared representation for unified vision, language, and audio generation, an unusual approach if it holds up under evaluation. <a href="https://arxiv.org/abs/2612.15631" target="_blank" rel="noopener noreferrer">↗</a></li><li>The Datasette team released a GraphQL plugin that uses Datasette Agent to help build queries, a small but practical example of AI-assisted query construction over SQLite data. <a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" target="_blank" rel="noopener noreferrer">↗</a></li><li>A new AI100 report, &#x27;AI Goes Mainstream,&#x27; assesses the scaling era and generative AI&#x27;s societal impact across governance, public perception, and economics. <a href="https://arxiv.org/abs/2612.15820" target="_blank" rel="noopener noreferrer">↗</a></li></ul>
+  </section>
+
+  <section class="explore-card">
+    <h2>One Thing to Explore</h2>
+    
+        <div class="explore-title">Inkling 2 Mini Base (Thinking Machines Lab)</div>
+        <p>It is a permissively licensed 26.4B looped mixture-of-experts base model that runs on a single high-memory workstation and supports LoRA fine-tuning on Tinker. It is a concrete way to study how looped MoE architectures behave and to practice fine-tuning a capable open base model.</p>
+        <a class="explore-link" href="https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/" target="_blank" rel="noopener noreferrer">Start here →</a>
+        
+  </section>
+  
+
+  <footer class="issue-footer">
+    <a href="../index.html">← All issues</a>
+  </footer>
+</main>
+
+<footer class="site-footer">
+  <p>AI-generated with no human review; may contain errors. Verify with the sources and use your own judgment.</p>
+  <p class="footer-links"><a href="../about.html">How this works</a>
+    · <a href="https://www.linkedin.com/in/dan-bough/" target="_blank" rel="noopener">Feedback</a>
+    · <a href="../feed.xml">RSS</a></p>
+</footer>
+
+<script>
+(function() {
+  try {
+    var saved = localStorage.getItem('ai-digest-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  var toggle = document.querySelector('.theme-toggle');
+  if (toggle) {
+    toggle.addEventListener('click', function() {
+      var current = document.documentElement.getAttribute('data-theme');
+      var next = current === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('ai-digest-theme', next); } catch (e) {}
+    });
+  }
+})();
+</script>
+</body>
+</html>
