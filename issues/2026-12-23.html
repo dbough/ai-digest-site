@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Briefing — 2026-12-23</title>
+<meta name="description" content="Since the last briefing, the dominant themes are agents moving into production and the governance questions that follow: Anthropic reports that Claude now writes nearly all of the code merged on its o">
+<meta property="og:site_name" content="AI Briefing">
+<meta property="og:title" content="AI Briefing — 2026-12-23">
+<meta property="og:description" content="Since the last briefing, the dominant themes are agents moving into production and the governance questions that follow: Anthropic reports that Claude now writes nearly all of the code merged on its o">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://ai.danbough.com/assets/android-chrome-512x512.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#111111">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="AI Briefing" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <a class="masthead-brand" href="../index.html"><img class="brand-mark" src="../assets/favicon.svg" alt="" width="28" height="28">AI Briefing</a>
+  <div class="masthead-actions">
+    <a class="nav-link" href="../about.html">How this works</a>
+    <a class="nav-link rss-link" href="../feed.xml" title="Subscribe via RSS">RSS</a>
+    <button class="theme-toggle" aria-label="Toggle dark mode">◐</button>
+  </div>
+</header>
+<main class="issue">
+  <div class="issue-header">
+    <p class="issue-kicker">Issue · 2026-12-23</p>
+    <h1 class="issue-title">AI Briefing</h1>
+    <p class="issue-substats">14 stories · Models (6) · Agents (4) · Enterprise (4) · Policy (4) · Safety (3)</p>
+    <p class="issue-disclaimer">Written automatically by AI with no human review, so it may contain mistakes. Read the linked sources and use your own judgment. <a href="../about.html">How this works</a></p>
+  </div>
+  <blockquote class="lede">Since the last briefing, the dominant themes are agents moving into production and the governance questions that follow: Anthropic reports that Claude now writes nearly all of the code merged on its own Claude Code team, and independent evaluators and labs are publishing oversight and security work for agents. Data handling is also under scrutiny, with Claude Opus 5.6 reportedly requiring data retention by default and Cloudflare changing its no-training language. Policy pressure is rising on both fronts, from Congress&#x27;s chip export package to antitrust and privacy challenges to Meta&#x27;s AI products. The candidate list is heavy on Hacker News and arXiv signal, so several model claims here are company-reported and not yet independently verified.</blockquote>
+
+  <section class="top-stories">
+    <h2>Top Stories</h2>
+    <div class="story-grid">
+    <article class="story-card" style="--accent:#0ea5e9;">
+      <div class="story-media story-media-fallback" style="background:linear-gradient(135deg, #0ea5e933, #0ea5e90d);"><span class="fallback-glyph" style="color:#0ea5e9;">✦</span></div>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="4/5"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">4/5</span>
+          <span class="tag-chip" style="border-color:#0ea5e9;color:#0ea5e9;">CODING</span><span class="tag-chip" style="border-color:#8b5cf6;color:#8b5cf6;">AGENTS</span>
+        </div>
+        <h3 class="story-headline">Anthropic says Claude now writes nearly all code merged on Claude Code team</h3>
+        <div class="story-dates">First reported 2026-12-23</div>
+        <p class="story-text">Boris Cherny, quoted by Simon Willison, says Claude wrote a low single-digit percentage of code merged at Anthropic when Claude Code launched in February 2025, more than 80% about fifteen months later, and nearly 100% now. He also says the team stopped long-term six-month roadmapping because iteration cycles shrank from months to about a month. These are internal, company-reported figures from an interested party.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>It is one of the clearest public signals that AI coding agents are becoming the main producers of production code inside a frontier lab, and that this is changing how software teams plan.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Teams should expect agent-written code to become the default and should invest in review, testing, and iteration processes rather than long planning cycles.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Suggests large productivity gains and faster iteration for teams that adopt coding agents deeply</li><li>Shows a concrete workflow that other engineering teams can study and copy</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Figures are self-reported by the company selling the tool and lack independent measurement of code quality</li><li>Heavy reliance on agent-written code raises review and accountability questions that the quote does not address</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://simonwillison.net/2026/Dec/23/boris-cherny/" target="_blank" rel="noopener noreferrer"><img src="https://simonwillison.net/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>simonwillison.net</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#ef4444;">
+      <a class="story-media" href="https://claude.com/changelog/claude-opus-5-6-data-retention" target="_blank" rel="noopener noreferrer"><img src="https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&amp;h=1260&amp;fit=crop" alt="Claude Opus 5.6 reportedly requires data retention by default, reigniting privacy debate" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="4/5"><span class="meter-seg filled" style="background:#ef4444;"></span><span class="meter-seg filled" style="background:#ef4444;"></span><span class="meter-seg filled" style="background:#ef4444;"></span><span class="meter-seg filled" style="background:#ef4444;"></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">4/5</span>
+          <span class="tag-chip" style="border-color:#ef4444;color:#ef4444;">ENTERPRISE</span><span class="tag-chip" style="border-color:#64748b;color:#64748b;">POLICY</span><span class="tag-chip" style="border-color:#6366f1;color:#6366f1;">MODELS</span>
+        </div>
+        <h3 class="story-headline">Claude Opus 5.6 reportedly requires data retention by default, reigniting privacy debate</h3>
+        <div class="story-dates">First reported 2026-12-22 · Latest update 2026-12-23</div>
+        <p class="story-text">Anthropic&#x27;s changelog entry for Claude Opus 5.6 describes a data-retention requirement applied by default, and it drew one of the largest discussions on Hacker News in the period. In the same window, OpenRouter announced verified zero data retention (ZDR) options, and a Cloudflare Responsible AI page dropped its statement that it does not train LLMs on customer data, which was also heavily discussed. Together these suggest that data-handling terms are becoming a live differentiator for AI vendors.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Data retention and training-use terms determine whether regulated and privacy-sensitive organizations can use frontier models, so changes here can shift enterprise procurement quickly.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>If you build on hosted models, check retention defaults and ZDR options per model and provider before shipping features that handle sensitive user data.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Retention may support abuse monitoring, safety review, and model improvement</li><li>Verified ZDR routing gives developers a clearer option for sensitive workloads</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Default retention can surprise enterprise customers who assumed zero retention</li><li>Vendors changing their data-use language erodes trust that was built on earlier promises</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://claude.com/changelog/claude-opus-5-6-data-retention" target="_blank" rel="noopener noreferrer"><img src="https://claude.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>claude.com</span></a><a class="source-chip" href="https://openrouter.ai/blog/announcements/verified-zdr/" target="_blank" rel="noopener noreferrer"><img src="https://openrouter.ai/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>openrouter.ai</span></a><a class="source-chip" href="https://news.ycombinator.com/item?id=51016411" target="_blank" rel="noopener noreferrer"><img src="https://news.ycombinator.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>news.ycombinator.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#dc2626;">
+      <a class="story-media" href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/" target="_blank" rel="noopener noreferrer"><img src="https://metr.org/assets/images/anthropic-control-assessment/share-card.png" alt="METR publishes independent assessment of Anthropic&#x27;s agent control and monitoring systems" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="4/5"><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg filled" style="background:#dc2626;"></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">4/5</span>
+          <span class="tag-chip" style="border-color:#dc2626;color:#dc2626;">SAFETY</span><span class="tag-chip" style="border-color:#8b5cf6;color:#8b5cf6;">AGENTS</span><span class="tag-chip" style="border-color:#64748b;color:#64748b;">POLICY</span>
+        </div>
+        <h3 class="story-headline">METR publishes independent assessment of Anthropic&#x27;s agent control and monitoring systems</h3>
+        <div class="story-dates">First reported 2026-12-23</div>
+        <p class="story-text">METR, an independent evaluation organization, published an assessment of Anthropic&#x27;s systems for controlling and monitoring agents. This is external scrutiny of how a major lab supervises autonomous agent behavior, rather than the lab&#x27;s own claims. The candidate list contains only the title and link, so specific findings are not confirmed here.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Independent evaluation of agent oversight is one of the few checks outside companies on whether deployed agents are actually controllable, and it sets a reference point for others.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Teams deploying agents with tool access should look at what monitoring and control layers are recommended and whether they can be reproduced in their own stack.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Third-party review adds credibility compared with self-assessment</li><li>Gives the field a concrete template for evaluating agent monitoring</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>An assessment of one company&#x27;s systems does not establish that agent control generalizes across the industry</li><li>Evaluators may only see the controls the lab chooses to expose</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/" target="_blank" rel="noopener noreferrer"><img src="https://metr.org/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>metr.org</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#8b5cf6;">
+      <a class="story-media" href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" target="_blank" rel="noopener noreferrer"><img src="https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo" alt="Google DeepMind introduces built-in security oversight agent for AI agents" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="4/5"><span class="meter-seg filled" style="background:#8b5cf6;"></span><span class="meter-seg filled" style="background:#8b5cf6;"></span><span class="meter-seg filled" style="background:#8b5cf6;"></span><span class="meter-seg filled" style="background:#8b5cf6;"></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">4/5</span>
+          <span class="tag-chip" style="border-color:#8b5cf6;color:#8b5cf6;">AGENTS</span><span class="tag-chip" style="border-color:#dc2626;color:#dc2626;">SAFETY</span>
+        </div>
+        <h3 class="story-headline">Google DeepMind introduces built-in security oversight agent for AI agents</h3>
+        <div class="story-dates">First reported 2026-12-22</div>
+        <p class="story-text">Google DeepMind published an early assessment of a built-in security oversight agent designed to provide real-time oversight of other AI agents. The approach places a monitoring agent alongside working agents rather than relying only on post-hoc review. Details beyond the headline framing are limited in the candidate snippet.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Real-time supervision of agents is becoming a core safety and security layer, and a lab-built oversight agent signals where agent infrastructure is heading.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Consider whether your agents need a runtime watcher that can flag or block risky tool calls, and watch for whether such oversight becomes available as a platform feature.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Catches unsafe agent actions while they happen rather than after damage</li><li>Can scale oversight beyond what human reviewers can manage</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>An oversight agent is itself a model that can fail or be manipulated</li><li>The assessment is described as early, so reliability evidence is limited</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" target="_blank" rel="noopener noreferrer"><img src="https://deepmind.google/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>deepmind.google</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#6366f1;">
+      <a class="story-media" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/" target="_blank" rel="noopener noreferrer"><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg" alt="Google says Gemini is back at the frontier after post-training work" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="4/5"><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">4/5</span>
+          <span class="tag-chip" style="border-color:#6366f1;color:#6366f1;">MODELS</span><span class="tag-chip" style="border-color:#f59e0b;color:#f59e0b;">RESEARCH</span>
+        </div>
+        <h3 class="story-headline">Google says Gemini is back at the frontier after post-training work</h3>
+        <div class="story-dates">First reported 2026-12-22 · Latest update 2026-12-23</div>
+        <p class="story-text">A Google blog post with a Google DeepMind researcher discusses how post-training work brought Gemini back to the frontier, and it drew strong Hacker News interest. The claim is company-reported; the candidate list does not include independent benchmark verification. The post is a useful look at how a lab frames its post-training process.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Frontier leadership shifts among labs quickly, and understanding what drove a recovery in post-training shows where capability gains are coming from.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>If you choose models by capability, re-evaluate Gemini on your own tasks rather than relying on prior rankings.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Gives insight into post-training practices that affect real model quality</li><li>Increases competition among frontier providers, which tends to lower prices and raise quality</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Leadership claims are company-reported and hard to verify without independent evals</li><li>Benchmark-driven rankings may not match performance on specific production tasks</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/" target="_blank" rel="noopener noreferrer"><img src="https://blog.google/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>blog.google</span></a><a class="source-chip" href="https://news.ycombinator.com/item?id=51016411" target="_blank" rel="noopener noreferrer"><img src="https://news.ycombinator.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>news.ycombinator.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#6366f1;">
+      <a class="story-media" href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener noreferrer"><img src="https://mistral.ai/cms-media/api/media/file/Social%20post.png" alt="Mistral launches Discovery, a frontier AI offering aimed at scientists" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="4/5"><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">4/5</span>
+          <span class="tag-chip" style="border-color:#6366f1;color:#6366f1;">MODELS</span><span class="tag-chip" style="border-color:#f59e0b;color:#f59e0b;">RESEARCH</span><span class="tag-chip" style="border-color:#ef4444;color:#ef4444;">ENTERPRISE</span>
+        </div>
+        <h3 class="story-headline">Mistral launches Discovery, a frontier AI offering aimed at scientists</h3>
+        <div class="story-dates">First reported 2026-12-22</div>
+        <p class="story-text">Mistral announced Mistral Discovery, positioned as frontier AI in the hands of scientists. It drew very high Hacker News engagement, which suggests strong interest from the research community. The candidate snippet does not include product specifics, so capabilities and access terms should be checked on Mistral&#x27;s announcement page.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>A major lab packaging frontier models for scientific workflows is a step toward AI as a research tool rather than only a chat or coding assistant.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Teams in research-heavy domains should evaluate whether a domain-specific product beats building their own scientific workflows on general APIs.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Could accelerate research in fields where frontier models have been hard to apply</li><li>Packaging for scientists may improve reliability over generic chat use</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Scientific claims made by AI products need careful validation by domain experts</li><li>Details are limited in the candidate snippet, so the real capability gap is unclear</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener noreferrer"><img src="https://mistral.ai/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>mistral.ai</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#6366f1;">
+      <a class="story-media" href="https://openai.com/index/chatgpt-financial-services-updates" target="_blank" rel="noopener noreferrer"><img src="https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&amp;h=900&amp;fit=fill" alt="OpenAI launches ChatGPT for Financial Services with GPT-6.3 Astra" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#6366f1;color:#6366f1;">MODELS</span><span class="tag-chip" style="border-color:#ef4444;color:#ef4444;">ENTERPRISE</span><span class="tag-chip" style="border-color:#ec4899;color:#ec4899;">BUSINESS</span>
+        </div>
+        <h3 class="story-headline">OpenAI launches ChatGPT for Financial Services with GPT-6.3 Astra</h3>
+        <div class="story-dates">First reported 2026-12-22</div>
+        <p class="story-text">OpenAI announced an update to ChatGPT for Financial Services built on GPT-6.3 Astra. The company highlights stronger financial reasoning, improved financial search, company screening tools, and expanded financial data access. These are company claims about a vertical product, and independent performance evidence is not in the candidates.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Vertical packaging with proprietary data is how frontier labs are moving into regulated industries, which affects competition with specialist software vendors.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Teams building in finance should compare vendor-supplied vertical tools with custom pipelines on their own data and compliance requirements.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Bundles reasoning, search, and data access for financial analysts</li><li>Lowers the barrier for finance teams without in-house AI engineering</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Financial accuracy claims are company-reported and need independent validation</li><li>Dependence on a single vendor&#x27;s data and tools creates lock-in risk</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://openai.com/index/chatgpt-financial-services-updates" target="_blank" rel="noopener noreferrer"><img src="https://openai.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>openai.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#6366f1;">
+      <a class="story-media" href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart" target="_blank" rel="noopener noreferrer"><img src="https://platform.kimi.ai/og.png?v=1" alt="Moonshot releases Kimi 3.2 Flash" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#6366f1;color:#6366f1;">MODELS</span><span class="tag-chip" style="border-color:#14b8a6;color:#14b8a6;">DEVELOPER TOOLS</span>
+        </div>
+        <h3 class="story-headline">Moonshot releases Kimi 3.2 Flash</h3>
+        <div class="story-dates">First reported 2026-12-23</div>
+        <p class="story-text">Moonshot published a quickstart for Kimi 3.2 Flash, a new model in its Kimi line, and it drew notable Hacker News attention. The candidate material is limited to the documentation link, so benchmarks, pricing, and context limits are not confirmed here.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Continued fast, cheap model releases from Chinese labs keep the price-performance frontier moving and give developers more options.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>If cost or speed matters, add Kimi 3.2 Flash to your evaluation set and check its API compatibility and rate limits.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Flash-class models typically offer lower latency and cost for high-volume tasks</li><li>Adds competition that can pressure pricing across providers</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Capabilities and benchmarks are not independently verified in the candidates</li><li>Using models from newer providers may raise data residency or compliance questions</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart" target="_blank" rel="noopener noreferrer"><img src="https://platform.kimi.ai/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>platform.kimi.ai</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#64748b;">
+      <a class="story-media" href="https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-500x500.jpg" alt="US Congress passes AI chip export controls that complicate Trump&#x27;s China trade truce" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="4/5"><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">4/5</span>
+          <span class="tag-chip" style="border-color:#64748b;color:#64748b;">POLICY</span><span class="tag-chip" style="border-color:#ec4899;color:#ec4899;">BUSINESS</span>
+        </div>
+        <h3 class="story-headline">US Congress passes AI chip export controls that complicate Trump&#x27;s China trade truce</h3>
+        <div class="story-dates">First reported 2026-12-22</div>
+        <p class="story-text">Congress unanimously passed a package of AI chip export controls that could disrupt the trade truce the Trump administration has maintained with China. The truce reportedly included a pledge not to impose new technology restrictions in exchange for critical mineral supplies, so the package forces a choice between enforcing the controls and preserving that deal. Implementation details are not in the candidate snippet.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Export controls shape who can access the compute that frontier AI depends on, and a legislated package is harder to reverse than executive action.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Teams relying on specific accelerators or cloud regions should monitor how the controls are implemented, since availability and pricing could shift.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Bipartisan support signals durable policy on AI compute security</li><li>Clarity on chip access can help companies plan supply</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Could escalate trade tensions and disrupt critical mineral supply chains</li><li>Compliance burdens may fall hardest on smaller firms and cloud customers</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/" target="_blank" rel="noopener noreferrer"><img src="https://arstechnica.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>arstechnica.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#f59e0b;">
+      <a class="story-media" href="https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize" target="_blank" rel="noopener noreferrer"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&amp;#038;strip=all&amp;#038;crop=0,0,100,100" alt="Mathematicians press OpenAI and Anthropic to show their work on claimed proofs" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#f59e0b;"></span><span class="meter-seg filled" style="background:#f59e0b;"></span><span class="meter-seg filled" style="background:#f59e0b;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#f59e0b;color:#f59e0b;">RESEARCH</span><span class="tag-chip" style="border-color:#dc2626;color:#dc2626;">SAFETY</span>
+        </div>
+        <h3 class="story-headline">Mathematicians press OpenAI and Anthropic to show their work on claimed proofs</h3>
+        <div class="story-dates">First reported 2026-12-22</div>
+        <p class="story-text">The Verge reports that mathematicians are challenging OpenAI and Anthropic to publish their work, after both companies claimed progress on major open problems, including through a website update that some see as an inadequate announcement. Researchers say they cannot tell what the results mean without full proofs. The critique concerns the verifiability of the claims rather than the claims themselves.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Claims of AI-driven mathematical discovery carry weight only if they can be checked, and the dispute sets norms for how labs should publish scientific results.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>When evaluating AI research claims for your own work, insist on reproducible artifacts such as formal proofs or released code before relying on them.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Public scrutiny pushes labs toward more rigorous and verifiable reporting</li><li>Formal verification of AI-generated proofs can make the results trustworthy</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Labs may release results quickly for publicity, creating confusion and hype</li><li>Some results may be hard to verify without specialist expertise</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize" target="_blank" rel="noopener noreferrer"><img src="https://theverge.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>theverge.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#64748b;">
+      <a class="story-media" href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/" target="_blank" rel="noopener noreferrer"><img src="https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104" alt="Meta&#x27;s Muse faces antitrust challenge in India over WhatsApp access for rival assistants" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg filled" style="background:#64748b;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#64748b;color:#64748b;">POLICY</span><span class="tag-chip" style="border-color:#ec4899;color:#ec4899;">BUSINESS</span>
+        </div>
+        <h3 class="story-headline">Meta&#x27;s Muse faces antitrust challenge in India over WhatsApp access for rival assistants</h3>
+        <div class="story-dates">First reported 2026-12-22</div>
+        <p class="story-text">A nonprofit in India has asked the competition regulator to block Meta&#x27;s Muse assistant on WhatsApp unless rival AI assistants are allowed on the platform. The challenge came days after Muse&#x27;s debut. Meta&#x27;s broader vision, as TechCrunch describes it, involves users&#x27; AI agents making connections for them, which raises platform-access questions.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Whether messaging platforms must open access to rival AI assistants could determine how distribution works for every assistant company.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>If your product depends on reaching users through a large messaging platform, track how platform-access rules are resolved.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Could prevent a dominant platform from privileging its own assistant</li><li>Opens distribution to smaller AI providers</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Forced interoperability may slow product development and complicate safety controls</li><li>The complaint is from one nonprofit and has not yet resulted in a regulatory decision</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/" target="_blank" rel="noopener noreferrer"><img src="https://techcrunch.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>techcrunch.com</span></a><a class="source-chip" href="https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/" target="_blank" rel="noopener noreferrer"><img src="https://techcrunch.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>techcrunch.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#ef4444;">
+      <a class="story-media" href="https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns" target="_blank" rel="noopener noreferrer"><img src="https://i.guim.co.uk/img/media/807f20449a9b5c6201188506713d74cfb9f10c69/0_0_3000_2400/master/3000.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=c61b17ac21163c8c98c98508af3d703d" alt="US hospital nurses say AI tools make their work worse" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#ef4444;"></span><span class="meter-seg filled" style="background:#ef4444;"></span><span class="meter-seg filled" style="background:#ef4444;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#ef4444;color:#ef4444;">ENTERPRISE</span><span class="tag-chip" style="border-color:#94a3b8;color:#94a3b8;">OTHER</span>
+        </div>
+        <h3 class="story-headline">US hospital nurses say AI tools make their work worse</h3>
+        <div class="story-dates">First reported 2026-12-22</div>
+        <p class="story-text">The Guardian reports that nurses are raising concerns as US hospitals push AI tools into clinical and administrative work, arguing the tools make everything worse. The story is based on nurse perspectives rather than a formal study, and the candidate snippet does not include specific outcomes. It is a human-centered view of an enterprise rollout that is often described only from the management side.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Frontline worker resistance can determine whether enterprise AI deployments succeed, especially in high-stakes settings like healthcare.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Involve end users early in designing clinical or operational AI tools and measure workload effects, not just accuracy.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Surfaces real workflow problems that vendor demos miss</li><li>Can push deployments toward designs that reduce rather than add burden</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Anecdotal worker accounts may not represent all deployments</li><li>Hospital administrators cite efficiency goals that these concerns may not address</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns" target="_blank" rel="noopener noreferrer"><img src="https://theguardian.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>theguardian.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#8b5cf6;">
+      <a class="story-media" href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/" target="_blank" rel="noopener noreferrer"><img src="https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/nightly-query-library-pipeline.png" alt="GitHub&#x27;s Qubot analytics agent learns between requests by reviewing its own logs" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('media-broken')"></a>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#8b5cf6;"></span><span class="meter-seg filled" style="background:#8b5cf6;"></span><span class="meter-seg filled" style="background:#8b5cf6;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#8b5cf6;color:#8b5cf6;">AGENTS</span><span class="tag-chip" style="border-color:#14b8a6;color:#14b8a6;">DEVELOPER TOOLS</span>
+        </div>
+        <h3 class="story-headline">GitHub&#x27;s Qubot analytics agent learns between requests by reviewing its own logs</h3>
+        <div class="story-dates">First reported 2026-12-22</div>
+        <p class="story-text">GitHub describes a second iteration of Qubot, its in-house Copilot-powered analytics agent, which now reviews past queries and its own session logs to find recurring errors and retries between requests. An earlier curated context layer made the agent three times faster in GitHub&#x27;s experiments, a company-reported figure. The post is a concrete example of an internal agent improving itself from production traces.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>Offline learning from agent logs is a practical pattern for improving agents without retraining models, and it shows how context curation is becoming an engineering discipline.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>Log tool-call failures and retries from your agents and build a periodic review step that turns recurring errors into context or instructions.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Improves agent accuracy without the cost of model retraining</li><li>Uses data the team already collects</li></ul></div><div class="cons"><h4>Cons</h4><ul><li>Automated learning from logs can reinforce bad patterns if not reviewed</li><li>Speedup figures are internal experiments and may not transfer to other data stacks</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/" target="_blank" rel="noopener noreferrer"><img src="https://blog.github.com/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>blog.github.com</span></a></div>
+      </div>
+    </article>
+    <article class="story-card" style="--accent:#6366f1;">
+      <div class="story-media story-media-fallback" style="background:linear-gradient(135deg, #6366f133, #6366f10d);"><span class="fallback-glyph" style="color:#6366f1;">✦</span></div>
+      <div class="story-body">
+        <div class="story-meta">
+          <span class="meter" role="img" aria-label="3/5"><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg filled" style="background:#6366f1;"></span><span class="meter-seg" style=""></span><span class="meter-seg" style=""></span></span>
+          <span class="meter-label">3/5</span>
+          <span class="tag-chip" style="border-color:#6366f1;color:#6366f1;">MODELS</span><span class="tag-chip" style="border-color:#14b8a6;color:#14b8a6;">DEVELOPER TOOLS</span>
+        </div>
+        <h3 class="story-headline">Claude Opus 5.6 and Sonnet 5.6 added to developer tooling</h3>
+        <div class="story-dates">First reported 2026-12-22</div>
+        <p class="story-text">Simon Willison&#x27;s llm-anthropic 0.32 release adds claude-opus-5.6 and claude-sonnet-5.6 to the LLM command-line tool, and he notes that Claude Opus 5.6 spotted a bug in a plugin during his development work. This is a small tooling change, but it shows the new Claude models are available through standard developer tooling. The rest of the Claude 5.6 coverage in this briefing is on data handling and oversight.</p>
+        <div class="callout callout-why"><span class="callout-label">Why it matters</span>It shows the Claude 5.6 family is available to developers through third-party tooling as well as official APIs.</div><div class="callout callout-builders"><span class="callout-label">For builders</span>If you use the llm CLI or similar tools, update the Anthropic plugin to access the new model names.</div>
+        <div class="pros-cons"><div class="pros"><h4>Pros</h4><ul><li>Quick access to new models through familiar tools</li></ul></div></div>
+        <div class="source-chips"><a class="source-chip" href="https://simonwillison.net/2026/Dec/22/llm-anthropic/" target="_blank" rel="noopener noreferrer"><img src="https://simonwillison.net/favicon.ico" alt="" class="source-favicon" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><span>simonwillison.net</span></a></div>
+      </div>
+    </article></div>
+  </section>
+  
+        <section class="relevance-section">
+          <h2>Especially Relevant to Your Work</h2>
+          <div class="relevance-grid"><div class="relevance-card"><h4>OpenAI launches ChatGPT for Financial Services with GPT-6.3 Astra</h4><p>Vertical packaging with proprietary data is how frontier labs are moving into regulated industries, which affects competition with specialist software vendors.</p><div class="relevance-bar-row"><span class="relevance-bar-label">Tech Consulting</span><span class="meter" role="img" aria-label="3/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span></span></div><div class="relevance-bar-row"><span class="relevance-bar-label">Entrepreneur/Small Business</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div></div><div class="relevance-card"><h4>Moonshot releases Kimi 3.2 Flash</h4><p>Continued fast, cheap model releases from Chinese labs keep the price-performance frontier moving and give developers more options.</p><div class="relevance-bar-row"><span class="relevance-bar-label">Developer</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div><div class="relevance-bar-row"><span class="relevance-bar-label">Entrepreneur/Small Business</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div></div><div class="relevance-card"><h4>Meta&#x27;s Muse faces antitrust challenge in India over WhatsApp access for rival assistants</h4><p>Whether messaging platforms must open access to rival AI assistants could determine how distribution works for every assistant company.</p><div class="relevance-bar-row"><span class="relevance-bar-label">Tech Consulting</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div><div class="relevance-bar-row"><span class="relevance-bar-label">Entrepreneur/Small Business</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div></div><div class="relevance-card"><h4>US hospital nurses say AI tools make their work worse</h4><p>Frontline worker resistance can determine whether enterprise AI deployments succeed, especially in high-stakes settings like healthcare.</p><div class="relevance-bar-row"><span class="relevance-bar-label">Tech Consulting</span><span class="meter" role="img" aria-label="3/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span></span></div><div class="relevance-bar-row"><span class="relevance-bar-label">Nonprofit</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div><div class="relevance-bar-row"><span class="relevance-bar-label">Coaching &amp; Human Impact</span><span class="meter" role="img" aria-label="3/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span></span></div></div><div class="relevance-card"><h4>GitHub&#x27;s Qubot analytics agent learns between requests by reviewing its own logs</h4><p>Offline learning from agent logs is a practical pattern for improving agents without retraining models, and it shows how context curation is becoming an engineering discipline.</p><div class="relevance-bar-row"><span class="relevance-bar-label">Developer</span><span class="meter" role="img" aria-label="3/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span></span></div></div><div class="relevance-card"><h4>Claude Opus 5.6 and Sonnet 5.6 added to developer tooling</h4><p>It shows the Claude 5.6 family is available to developers through third-party tooling as well as official APIs.</p><div class="relevance-bar-row"><span class="relevance-bar-label">Developer</span><span class="meter" role="img" aria-label="2/3"><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg filled" style="background:#0ea5e9;"></span><span class="meter-seg" style=""></span></span></div></div></div>
+        </section>
+  <section class="worth-watching">
+    <h2>Worth Watching</h2>
+    <ul class="worth-watching-list"><li>Mistral&#x27;s reported $1.8k monthly &#x27;Max&#x27; tier for Vibe usage signals that top-end pricing for agentic coding is rising, which could shift how small teams budget for AI tools. <a href="https://mistral.ai/pricing/" target="_blank" rel="noopener noreferrer">↗</a></li><li>micro1 says it acquired the open-source coding agent OpenHands for over $100M, a consolidation signal for open coding-agent projects that depend on commercial traction. <a href="https://latent.space/p/ainews-openhands-micro1/" target="_blank" rel="noopener noreferrer">↗</a></li><li>Google acknowledged in a since-deleted blog post that AI search features are sharply reducing clicks to publisher sites, a development with direct implications for web-based businesses and content creators. <a href="https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites" target="_blank" rel="noopener noreferrer">↗</a></li><li>Grammarly&#x27;s parent agreed to pay $3M to $3.5M to settle a class action over its Expert Review feature that used real experts&#x27; names and likenesses without permission, a precedent for AI likeness claims. <a href="https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement" target="_blank" rel="noopener noreferrer">↗</a></li><li>Anthropic&#x27;s Claude Code team is reported to have moved from six-month roadmaps to roughly monthly iteration, a planning shift other product teams may follow. <a href="https://simonwillison.net/2026/Dec/23/boris-cherny/" target="_blank" rel="noopener noreferrer">↗</a></li><li>Cognition&#x27;s Devin coding agent is now available on iPhone and iPad, letting developers delegate tasks and review pull requests away from a desk. <a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/" target="_blank" rel="noopener noreferrer">↗</a></li><li>OpenAI published an update on its approach to safety cases, a potentially important framing for how labs justify deployment decisions, though details are not in the candidate snippet. <a href="https://openai.com/index/openai-safety-cases-update/" target="_blank" rel="noopener noreferrer">↗</a></li><li>Anthropic&#x27;s Claude is reported to be getting better at writing vulnerability patches, not only finding bugs, though defenders are still overwhelmed by flaws according to Wired&#x27;s read of the new open-source patch report. <a href="https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/" target="_blank" rel="noopener noreferrer">↗</a></li><li>A new arXiv study finds that chain-of-thought controllability evaluations are underelicited, meaning current tests may understate how well models can control their reasoning to evade monitors, which matters for oversight design. <a href="https://arxiv.org/abs/2612.35873" target="_blank" rel="noopener noreferrer">↗</a></li><li>Export-control and cryptanalysis restrictions introduced by major AI labs have angered the US cryptography community, a fight over who controls encryption that could widen. <a href="https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/" target="_blank" rel="noopener noreferrer">↗</a></li></ul>
+  </section>
+
+  <section class="explore-card">
+    <h2>One Thing to Explore</h2>
+    
+        <div class="explore-title">Dogwood: an open-source governance language for AI agent tool calls</div>
+        <p>Dogwood expresses policies that go beyond checking single tool calls, such as rate limits and prerequisite ordering across time, and AWS shows how to author these rules for a coding agent and enforce them through the AgentCore gateway. For a technically experienced person working with agents, this is a concrete way to study runtime governance as code, which is becoming central as agents get more tool access.</p>
+        <a class="explore-link" href="https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/" target="_blank" rel="noopener noreferrer">Start here →</a>
+        
+  </section>
+  
+
+  <footer class="issue-footer">
+    <a href="../index.html">← All issues</a>
+  </footer>
+</main>
+
+<footer class="site-footer">
+  <p>AI-generated with no human review; may contain errors. Verify with the sources and use your own judgment.</p>
+  <p class="footer-links"><a href="../about.html">How this works</a>
+    · <a href="https://www.linkedin.com/in/dan-bough/" target="_blank" rel="noopener">Feedback</a>
+    · <a href="../feed.xml">RSS</a></p>
+</footer>
+
+<script>
+(function() {
+  try {
+    var saved = localStorage.getItem('ai-digest-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+  var toggle = document.querySelector('.theme-toggle');
+  if (toggle) {
+    toggle.addEventListener('click', function() {
+      var current = document.documentElement.getAttribute('data-theme');
+      var next = current === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('ai-digest-theme', next); } catch (e) {}
+    });
+  }
+})();
+</script>
+</body>
+</html>
